@@ -313,7 +313,7 @@ const App = () => {
             {/* Left Column */}
             <div className="hero-left fade-in-up">
               <div className="hero-badge">
-                <span className="badge-dot"></span> v1.0 Now Public
+                <span className="badge-dot"></span> v1.0 Now Live
               </div>
               <h1 className="hero-title">
                 Lightning-fast <br />
